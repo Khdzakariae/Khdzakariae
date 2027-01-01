@@ -6,14 +6,7 @@
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:elkhadirzakarie1337@gmail.com)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/zakariaelkhad11)
 
-I am an AI Engineer at **Intelligent Components** and a Software Engineer at **PayTic**, building agentic AI for payment operations. I am also studying AI engineering at **42 Paris**, after completing the Common Core at **1337 Coding School** in Morocco.
-
-## Experience
-
-| Role | Company | Period |
-|---|---|---|
-| **Software Engineer** | PayTic | May 2026 - Present |
-| **AI Engineer** | Intelligent Components | January 2026 - Present |
+I am an AI Engineer building agentic AI for payment operations. I am also studying AI engineering at **42 Paris**, after completing the Common Core at **1337 Coding School** in Morocco.
 
 ## Technical Skills
 
